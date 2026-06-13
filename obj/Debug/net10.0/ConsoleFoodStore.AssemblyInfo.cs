@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleFoodStore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+acb7526ddaa6ca7fa967c3d9ed4398ba62d0cd3c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleFoodStore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleFoodStore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
