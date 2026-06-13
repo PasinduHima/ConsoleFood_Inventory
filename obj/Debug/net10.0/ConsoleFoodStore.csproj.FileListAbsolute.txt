@@ -1,0 +1,14 @@
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\bin\Debug\net10.0\ConsoleFoodStore.exe
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\bin\Debug\net10.0\ConsoleFoodStore.deps.json
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\bin\Debug\net10.0\ConsoleFoodStore.runtimeconfig.json
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\bin\Debug\net10.0\ConsoleFoodStore.dll
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\bin\Debug\net10.0\ConsoleFoodStore.pdb
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.AssemblyInfoInputs.cache
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.AssemblyInfo.cs
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.csproj.CoreCompileInputs.cache
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.dll
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\refint\ConsoleFoodStore.dll
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.pdb
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ConsoleFoodStore.genruntimeconfig.cache
+C:\Users\himal\OneDrive\Desktop\C#\ArrayProject\ConsoleFoodStore\ConsoleFoodStore\obj\Debug\net10.0\ref\ConsoleFoodStore.dll
